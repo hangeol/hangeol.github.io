@@ -7,7 +7,7 @@ const publications = [
     href: "https://arxiv.org/abs/2505.19075",
   },
   {
-    venue: "Under review · 2026",
+    venue: "ICLR 2027",
     title: "LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation",
     authors: "Jaeyun Shin*, Hangeol Chang*, Jong Chul Ye",
     summary: "Factorized teacher composition that improves visual grounding while preserving text-only reasoning in multimodal on-policy distillation.",
@@ -44,6 +44,7 @@ const publications = [
 ];
 
 const news = [
+  { date: "Dec. 2026", text: "LEGO-OPD accepted to ICLR 2027." },
   { date: "Nov. 2026", text: "HYPER accepted to EACL Findings 2027." },
   { date: "Sep. 2026", text: "LEGO-OPD released on arXiv." },
   { date: "Sep. 2026", text: "Dementia-R1 selected for an oral presentation at EMNLP 2026." },
